@@ -20,7 +20,7 @@ The complete design is developed and functionally verified using Xilinx Vivado.
 - Verify normal and corrupted data transmissions through simulation.
 
 ## 3. System Architecture
-
+![UART CRC-8 Architecture](Documentation/uart_crc8_architecture.png)
 The project consists of the following major blocks:
 
 1. Baud Rate Generator
