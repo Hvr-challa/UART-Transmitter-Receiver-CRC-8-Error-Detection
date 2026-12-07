@@ -93,7 +93,11 @@ Four test scenarios were implemented.
 - Transmission 4: PASS — CRC error detected
 
 All four test scenarios passed in Vivado behavioral simulation.
+### Detailed Simulation Results
 
+For the complete test results, see:
+
+[Simulation Results](Documentation/simulation_results.txt)
 ## 8. Simulation Waveform
 
 The following waveform shows the UART communication and error detection scenarios.
