@@ -1,0 +1,46 @@
+UART TRANSMITTER AND RECEIVER WITH CRC-8 ERROR DETECTION
+=======================================================
+
+Simulation Tool: Xilinx Vivado 2024.2
+Simulator: Vivado XSim
+
+TEST 1: NORMAL TRANSMISSION
+---------------------------
+Transmitted Data: A5
+Received Data:    A5
+CRC Error:        0
+Data Valid:       1
+Result: PASS
+
+TEST 2: NORMAL TRANSMISSION
+---------------------------
+Transmitted Data: 3C
+Received Data:    3C
+CRC Error:        0
+Data Valid:       1
+Result: PASS
+
+TEST 3: STOP BIT FRAME ERROR
+----------------------------
+Transmitted Data: 5A
+Condition: Invalid stop bit
+Result: PASS
+Frame Error Successfully Detected
+
+TEST 4: DATA BIT-FLIP CRC ERROR
+-------------------------------
+Transmitted Data: C3
+Corrupted Received Data: 81
+Condition: Data bit corruption
+Result: PASS
+CRC-8 Error Successfully Detected
+
+=======================================================
+FINAL SIMULATION SUMMARY
+
+Total Test Cases: 4
+Successful Test Cases: 4
+Failed Test Cases: 0
+
+OVERALL RESULT: ALL TEST CASES PASSED
+=======================================================
