@@ -1,0 +1,22 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.vcd
+
+# Simulation and synthesis outputs
+*.pb
+*.rpt
+*.dcp
+*.bit
+*.ltx
+
+# Vivado cache and generated folders
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+runs/
